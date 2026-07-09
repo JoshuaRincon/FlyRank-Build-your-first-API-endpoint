@@ -2,6 +2,27 @@
 
 A simple backend server with two JSON endpoints built with Node.js and Express.
 
+## Endpoint Mapping
+
+| Method | Endpoint | Description | Response Format |
+|--------|----------|-------------|-----------------|
+| GET | `/api/hello` | Returns a greeting message | JSON with message and status |
+| GET | `/api/time` | Returns current server timestamp | JSON with timestamp and timezone |
+
+### Request/Response Flow
+
+```
+Client Request → Server Processing → JSON Response
+```
+
+**Example Flow:**
+```
+1. Client sends: GET /api/hello
+2. Server receives request
+3. Server processes and generates response
+4. Server sends: {"message": "Hello from FlyRank API!", "status": "success"}
+```
+
 ## Endpoints
 
 ### GET /api/hello
